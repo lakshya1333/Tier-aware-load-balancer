@@ -1,0 +1,19 @@
+{
+  "name": "tiergate",
+  "description": "A tier-aware load balancer for chatbot traffic",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "workers": "node workers/start.js",
+    "start": "node src/index.js",
+    "test": "node --test --test-concurrency=1 \"test/*.test.js\"",
+    "load": "node load/loadTest.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
